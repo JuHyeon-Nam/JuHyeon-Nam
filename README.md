@@ -1,16 +1,16 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 934px)" srcset="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/compact.png">
-    <img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/header.png" width="802" alt="남주현 · 로봇 제어와 제조 AI. 약 2년간 자동화 설비를 시운전하고 점검했습니다. 지금은 협동로봇의 경로를 설계하고 검증합니다.">
+    <source media="(max-width: 934px)" srcset="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/compact.png?v=2">
+    <img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/header.png?v=2" width="754" alt="남주현 · 로봇 제어와 제조 AI. 자동화 설비를 직접 다룬 경험을 살려 로봇 제어와 설비 진단 소프트웨어를 만듭니다.">
   </picture><br>
-  <a href="https://github.com/JuHyeon-Nam/ur30-vision-motion"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/ur30.png" width="398" alt="UR30 협동로봇 제어 · 한국생산기술연구원. 청진기를 뗄 때 로봇팔이 흔들렸습니다. 관절별 오차를 비교해 복귀 경로를 바꿨습니다."></a>
-  <a href="https://github.com/JuHyeon-Nam/ksmte-2026-fall-tool-wear"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/wear.png" width="398" alt="드릴 소리로 공구 마모 진단 · 한국생산제조학회 · 제1저자 발표. 가공 소리로 마모 단계를 분류하는 모델을 공동 개발해 159건 중 154건을 맞혔습니다."></a>
-  <a href="https://github.com/JuHyeon-Nam/Recycle_VQA_Challenge"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/vqa.png" width="398" alt="재활용품 사진 질의응답 · SSAFY AI 챌린지 · 최우수상. InternVL과 Qwen이 자주 틀리는 질문을 유형별로 나눠 재검토할 문항을 골랐습니다. 193팀 중 1위."></a>
-  <a href="https://github.com/JuHyeon-Nam/ServiceRobot_AI"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/phm.png" width="398" alt="무인운반로봇 고장 진단 · LightGBM · FastAPI. 로봇을 선택하면 고장 유형과 먼저 점검할 센서를 보여 주는 3D 관제 화면을 만들었습니다."></a>
-  <a href="https://github.com/JuHyeon-Nam/semiconductor-process-fault-detection"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/secom.png" width="398" alt="반도체 공정 불량 탐지 · SECOM · scikit-learn. 경보 기준을 바꿔 가며 놓치는 불량과 오경보가 얼마나 달라지는지 비교했습니다."></a>
-  <a href="https://github.com/JuHyeon-Nam/wafer-ai-analyst"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/wafer.png" width="398" alt="웨이퍼 측정 데이터 분석 · Python · Streamlit. 측정 장비가 저장한 CSV와 엑셀 파일을 읽어 소자별 특성과 이상 후보를 한 화면에 담았습니다."></a>
-  <a href="https://github.com/JuHyeon-Nam/HEOGAON"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/heogaon.png" width="398" alt="허가온 · 창업 인허가 안내 · SSAFY × 카카오테크 부트캠프 · 본선. AI가 창업 조건을 빠짐없이 묻는지, 안내한 서류에 근거가 있는지 확인했습니다."></a>
-  <a href="https://github.com/whtjddlr/carch"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/carch.png" width="398" alt="카치 · 카드 혜택 비교 · Vue 3 · REST API. 같은 소비 내역으로 내 카드와 추천 카드의 혜택을 비교하는 화면을 개발했습니다."></a>
+  <a href="https://github.com/JuHyeon-Nam/ur30-vision-motion"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/ur30.png?v=2" width="374" alt="UR30 협동로봇 제어 · 한국생산기술연구원. 청진기를 뗄 때 로봇팔이 흔들렸습니다. 관절별 오차를 비교해 복귀 경로를 바꿨습니다."></a>
+  <a href="https://github.com/JuHyeon-Nam/ksmte-2026-fall-tool-wear"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/wear.png?v=2" width="374" alt="드릴 소리로 공구 마모 진단 · 한국생산제조학회 · 제1저자 발표. 가공 소리로 마모 단계를 분류하는 모델을 공동 개발해 159건 중 154건을 맞혔습니다."></a>
+  <a href="https://github.com/JuHyeon-Nam/Recycle_VQA_Challenge"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/vqa.png?v=2" width="374" alt="재활용품 사진 질의응답 · SSAFY AI 챌린지 · 최우수상. InternVL과 Qwen이 자주 틀리는 질문을 유형별로 나눠 재검토할 문항을 골랐습니다. 193팀 중 1위."></a>
+  <a href="https://github.com/JuHyeon-Nam/ServiceRobot_AI"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/phm.png?v=2" width="374" alt="무인운반로봇 고장 진단 · LightGBM · FastAPI. 로봇을 선택하면 3D 화면에서 위치를 찾고 진단 결과와 센서값을 함께 볼 수 있습니다."></a>
+  <a href="https://github.com/JuHyeon-Nam/HEOGAON"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/heogaon.png?v=2" width="374" alt="허가온 · 창업 인허가 안내 · SSAFY × 카카오테크 부트캠프 · 본선. AI가 업종에 맞는 질문을 하는지, 필요한 서류를 정확히 안내하는지 검증했습니다."></a>
+  <a href="https://github.com/whtjddlr/carch"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/carch.png?v=2" width="374" alt="카치 · 카드 혜택 비교 · Vue 3 · REST API. 이번 달에 다른 카드를 썼다면 얼마나 아꼈을지 비교할 수 있는 화면을 개발했습니다."></a>
+  <a href="https://github.com/JuHyeon-Nam/semiconductor-process-fault-detection"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/secom.png?v=2" width="374" alt="반도체 공정 불량 탐지 · SECOM · scikit-learn. 경보 기준을 바꿔 가며 놓치는 불량과 오경보가 얼마나 달라지는지 비교했습니다."></a>
+  <a href="https://github.com/JuHyeon-Nam/wafer-ai-analyst"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/wafer.png?v=2" width="374" alt="웨이퍼 측정 데이터 분석 · Python · Streamlit. 측정 장비가 저장한 CSV와 엑셀 파일을 읽어 소자별 특성과 이상 후보를 한 화면에 담았습니다."></a>
 </p>
 
 ## 프로젝트별 시연과 분석 자료
@@ -63,15 +63,51 @@
 <details>
 <summary><strong>무인운반로봇 고장 진단</strong> · 3D 관제 화면</summary>
 
-무인운반로봇을 고르면 배터리와 주행 기록을 바탕으로 추정한 고장 유형과 점검할 센서를 한 화면에서 확인할 수 있습니다. 정상 상태와 여덟 가지 고장을 구분하고, 진단 결과를 정비 작업 등록으로 이어지게 했습니다.
+가상 공장에서 운행하는 무인운반로봇 27대의 상태를 한 화면에 모았습니다. 목록에서 로봇을 고르면 3D 화면이 해당 로봇을 따라갑니다. 오른쪽에서 진단 결과와 배터리 잔량, 진동, 온도 변화를 확인하고 정비를 요청할 수 있습니다.
 
-로봇이 다닌 장소만 보고 고장을 맞히지 않도록 절대좌표는 모델 입력에서 뺐습니다. 아래 시연에서는 미리 정한 시나리오에 따라 로봇의 상태가 바뀝니다.
+LightGBM으로 정상 상태와 여덟 가지 고장을 구분했습니다. 모델이 특정 장소를 고장과 연결해 학습하지 않도록 위치 좌표는 입력에서 뺐습니다. 아래 화면은 합성 데이터와 기존 기록으로 **AGV-03의 주행 경로에 장애물이 있는 상황**을 재현한 예입니다.
 
-[저장소](https://github.com/JuHyeon-Nam/ServiceRobot_AI) · [38초 시연](https://github.com/JuHyeon-Nam/ServiceRobot_AI/blob/main/assets/twin_walkthrough.mp4) · [모델 평가](https://github.com/JuHyeon-Nam/ServiceRobot_AI/blob/main/docs/MODEL_CARD.md)
+[저장소](https://github.com/JuHyeon-Nam/ServiceRobot_AI) · [기존 화면 시연 · 38초](https://github.com/JuHyeon-Nam/ServiceRobot_AI/blob/main/assets/twin_walkthrough.mp4) · [모델 평가](https://github.com/JuHyeon-Nam/ServiceRobot_AI/blob/main/docs/MODEL_CARD.md)
 
-| 로봇 관제 화면 | 고장 진단에 쓰인 센서 특징 |
+<a href="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/robot-diagnosis.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/robot-diagnosis.png" alt="가상 공장 AGV-03 위치와 경로 장애물 진단, 센서 추이" width="800"></a>
+
+<sub>12월 15일 개편 화면입니다. 공개 저장소와 영상은 개편 전 버전입니다.</sub>
+
+| 개편 전 관제 화면 | 고장 진단에 쓰인 센서 특징 |
 | :---: | :---: |
-| <a href="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/twin_workspace.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/twin_workspace.png" alt="로봇 관제 화면" width="275"></a> | <a href="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/feature_importance.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/feature_importance.png" alt="고장 진단에 쓰인 센서 특징" width="275"></a> |
+| <a href="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/twin_workspace.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/twin_workspace.png" alt="개편 전 관제 화면" width="275"></a> | <a href="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/feature_importance.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/ServiceRobot_AI/main/assets/feature_importance.png" alt="고장 진단에 쓰인 센서 특징" width="275"></a> |
+
+</details>
+
+<details>
+<summary><strong>허가온 · 창업 인허가 안내</strong> · AI 응답 검증</summary>
+
+판매 품목을 말하지 않은 신청자에게 AI가 어떤 상품을 팔지 먼저 묻는지 확인했습니다. 안내한 서류와 담당 부서가 법령이나 정부 문서에 근거하는지도 검토했습니다.
+
+SSAFY와 카카오테크 부트캠프가 함께한 AI 해커톤에서 **103개 팀 중 본선 6개 팀에 선정됐습니다.**
+
+[저장소](https://github.com/JuHyeon-Nam/HEOGAON) · [시연 영상](https://youtu.be/qiv1yjfYUZQ)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-diagnosis-app.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-diagnosis-app.png" alt="창업 인허가 진단" width="284"></a>&#8194;
+  <a href="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-documents-app.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-documents-app.png" alt="준비 서류 안내" width="284"></a>
+</p>
+
+</details>
+
+<details>
+<summary><strong>카치 · 카드 혜택 비교</strong> · 월별 소비 분석</summary>
+
+이번 달에 쓴 금액을 다른 카드로 결제했다면 혜택이 얼마나 달라졌을지 비교하는 서비스입니다. Vue로 카드 메인과 소비계획·분석 화면을 개발하고 팀원이 만든 API를 연결했습니다.
+
+월별 지출을 업종별로 나눠 보여 주고 같은 소비 내역으로 보유 카드와 추천 카드의 예상 혜택을 비교할 수 있게 했습니다.
+
+[저장소](https://github.com/whtjddlr/carch)
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/01_cards_home.png"><img src="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/01_cards_home.png" alt="보유 카드" width="284"></a>&#8194;
+  <a href="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/02_analytics.png"><img src="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/02_analytics.png" alt="월별 소비 분석" width="284"></a>
+</p>
 
 </details>
 
@@ -102,36 +138,6 @@ SECOM 공정 데이터로 경보 기준에 따라 불량을 얼마나 더 찾고
 | 측정 결과 요약 | 소자별 측정 특징 |
 | :---: | :---: |
 | <a href="https://raw.githubusercontent.com/JuHyeon-Nam/wafer-ai-analyst/main/docs/assets/dashboard_summary.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/wafer-ai-analyst/main/docs/assets/dashboard_summary.png" alt="측정 결과 요약" width="275"></a> | <a href="https://raw.githubusercontent.com/JuHyeon-Nam/wafer-ai-analyst/main/docs/assets/feature_table_preview.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/wafer-ai-analyst/main/docs/assets/feature_table_preview.png" alt="소자별 측정 특징" width="275"></a> |
-
-</details>
-
-<details>
-<summary><strong>허가온 · 창업 인허가 안내</strong> · AI 응답 검증</summary>
-
-판매 품목을 말하지 않은 신청자에게 AI가 어떤 상품을 팔지 먼저 묻는지 확인했습니다. 안내한 서류와 담당 부서가 법령이나 정부 문서에 근거하는지도 검토했습니다.
-
-SSAFY와 카카오테크 부트캠프가 함께한 AI 해커톤에서 **103개 팀 중 본선 6개 팀에 선정됐습니다.**
-
-[저장소](https://github.com/JuHyeon-Nam/HEOGAON) · [시연 영상](https://youtu.be/qiv1yjfYUZQ)
-
-| 창업 인허가 진단 | 준비 서류 안내 |
-| :---: | :---: |
-| <a href="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-diagnosis-app.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-diagnosis-app.png" alt="창업 인허가 진단" width="185"></a> | <a href="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-documents-app.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/heogaon-documents-app.png" alt="준비 서류 안내" width="185"></a> |
-
-</details>
-
-<details>
-<summary><strong>카치 · 카드 혜택 비교</strong> · 월별 소비 분석</summary>
-
-이번 달에 쓴 금액을 다른 카드로 결제했다면 혜택이 얼마나 달라졌을지 비교하는 서비스입니다. Vue로 카드 메인과 소비계획·분석 화면을 개발하고 팀원이 만든 API를 연결했습니다.
-
-월별 지출을 업종별로 나눠 보여 주고 같은 소비 내역으로 보유 카드와 추천 카드의 예상 혜택을 비교할 수 있게 했습니다.
-
-[저장소](https://github.com/whtjddlr/carch)
-
-| 보유 카드 | 월별 소비 분석 |
-| :---: | :---: |
-| <a href="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/01_cards_home.png"><img src="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/01_cards_home.png" alt="보유 카드" width="145"></a> | <a href="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/02_analytics.png"><img src="https://raw.githubusercontent.com/whtjddlr/carch/81356ac769b7a8ca839a48dcae94e54acb829b40/docs/screenshots/appstore/iphone-6-9/02_analytics.png" alt="월별 소비 분석" width="145"></a> |
 
 </details>
 
