@@ -7,7 +7,7 @@
   <a href="https://github.com/JuHyeon-Nam/ksmte-2026-fall-tool-wear"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/wear.png?v=2" width="374" alt="드릴 소리로 공구 마모 진단 · 한국생산제조학회 · 제1저자 발표. 가공 소리로 마모 단계를 분류하는 모델을 공동 개발해 159건 중 154건을 맞혔습니다."></a>
   <a href="https://github.com/JuHyeon-Nam/Recycle_VQA_Challenge"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/vqa.png?v=2" width="374" alt="재활용품 사진 질의응답 · SSAFY AI 챌린지 · 최우수상. InternVL과 Qwen이 자주 틀리는 질문을 유형별로 나눠 재검토할 문항을 골랐습니다. 193팀 중 1위."></a>
   <a href="https://github.com/JuHyeon-Nam/ServiceRobot_AI"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/phm.png?v=2" width="374" alt="무인운반로봇 고장 진단 · LightGBM · FastAPI. 로봇을 선택하면 3D 화면에서 위치를 찾고 진단 결과와 센서값을 함께 볼 수 있습니다."></a>
-  <a href="https://github.com/JuHyeon-Nam/HEOGAON"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/heogaon-mobile.png?v=3"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/heogaon.png?v=4" width="374" alt="허가온 · 창업 인허가 안내 · SSAFY × 카카오테크 부트캠프 · 본선. AI가 업종에 맞는 질문을 하는지, 필요한 서류를 정확히 안내하는지 검증했습니다."></picture></a>
+  <a href="https://github.com/JuHyeon-Nam/HEOGAON"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/275ba45fc5ae8379f439034ebd1f8c789b9ecc1e/assets/showcase/heogaon-mobile.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/275ba45fc5ae8379f439034ebd1f8c789b9ecc1e/assets/showcase/heogaon.png" width="374" alt="허가온 · 창업 인허가 안내 · SSAFY × 카카오테크 해커톤 · 본선. AI가 업종에 맞는 질문을 하는지, 필요한 서류를 정확히 안내하는지 검증했습니다."></picture></a>
   <a href="https://github.com/whtjddlr/carch"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/c6cc83e1a003568559a2e5f68b9f825f477c43cd/assets/showcase/carch-mobile.png"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/c6cc83e1a003568559a2e5f68b9f825f477c43cd/assets/showcase/carch.png" width="374" alt="카치 · 카드 혜택 비교 · SSAFY 프로젝트 우수상. 이번 달에 다른 카드를 썼다면 얼마나 아꼈을지 비교할 수 있는 화면을 개발했습니다."></picture></a>
   <a href="https://github.com/JuHyeon-Nam/semiconductor-process-fault-detection"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/secom.png?v=2" width="374" alt="반도체 공정 불량 탐지 · SECOM · scikit-learn. 경보 기준을 바꿔 가며 놓치는 불량과 오경보가 얼마나 달라지는지 비교했습니다."></a>
   <a href="https://github.com/JuHyeon-Nam/wafer-ai-analyst"><img src="https://raw.githubusercontent.com/JuHyeon-Nam/JuHyeon-Nam/main/assets/showcase/wafer.png?v=2" width="374" alt="웨이퍼 측정 데이터 분석 · Python · Streamlit. 측정 장비가 저장한 CSV와 엑셀 파일을 읽어 소자별 특성과 이상 후보를 한 화면에 담았습니다."></a>
@@ -84,7 +84,7 @@ LightGBM으로 정상 상태와 여덟 가지 고장을 구분했습니다. 모�
 
 판매 품목을 말하지 않은 신청자에게 AI가 어떤 상품을 팔지 먼저 묻는지 확인했습니다. 안내한 서류와 담당 부서가 법령이나 정부 문서에 근거하는지도 검토했습니다.
 
-SSAFY와 카카오테크 부트캠프가 함께한 AI 해커톤에서 **103개 팀 중 본선 6개 팀에 선정됐습니다.**
+SSAFY와 카카오테크가 함께한 AI 해커톤에서 **103개 팀 중 본선 6개 팀에 선정됐습니다.**
 
 [저장소](https://github.com/JuHyeon-Nam/HEOGAON) · [시연 영상](https://youtu.be/qiv1yjfYUZQ)
 
